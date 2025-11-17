@@ -1,5 +1,5 @@
 {
-  "name": "mcp-ripgrep",
+  "name": "@iflow-mcp/mcp-ripgrep",
   "version": "0.4.0",
   "description": "An MCP server to wrap ripgrep",
   "main": "dist/index.js",
